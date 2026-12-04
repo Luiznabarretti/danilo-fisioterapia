@@ -3,34 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danilo do Prado Nabarretti | Fisioterapia Desportiva e Alívio da Dor</title>
+    <title>Danilo do Prado Nabarretti | Fisioterapia Desportiva e Tratamento da Dor</title>
     
     <!-- Meta tags de SEO e Compartilhamento -->
-    <meta name="description" content="Fisioterapia Desportiva e Terapia Manual em Mogi das Cruzes. Atendimento domiciliar individualizado para atletas e alívio de dores crônicas. CREFITO 449469-F.">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#f0fdfa',
-                            100: '#ccfbf1',
-                            500: '#14b8a6',
-                            600: '#0d9488',
-                            700: '#0f766e',
-                            800: '#115e59',
-                            900: '#134e4a',
-                        }
-                    }
-                }
-            }
+    <meta name="description" content="Fisioterapia Desportiva e Terapia Manual em Mogi das Cruzes. Atendimento domiciliar individualizado para atletas e tratamento de dores crônicas. CREFITO 449469-F.">
+    <meta name="theme-color" content="#0d9488">
+    <link rel="canonical" href="https://danilo-fisioterapia.vercel.app/">
+    <link rel="icon" type="image/png" href="danilo.png">
+    <link rel="apple-touch-icon" href="danilo.png">
+
+    <!-- Open Graph (prévia ao compartilhar no WhatsApp, Instagram, Facebook etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Danilo Nabarretti | Fisioterapia">
+    <meta property="og:title" content="Danilo do Prado Nabarretti | Fisioterapia Desportiva Domiciliar">
+    <meta property="og:description" content="Fisioterapia Desportiva e Terapia Manual em domicílio em Mogi das Cruzes. Agende sua avaliação online. CREFITO 449469-F.">
+    <meta property="og:url" content="https://danilo-fisioterapia.vercel.app/">
+    <meta property="og:image" content="https://danilo-fisioterapia.vercel.app/danilo.png">
+    <meta property="og:image:width" content="476">
+    <meta property="og:image:height" content="476">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Dados estruturados para o Google (negócio local com área de atendimento) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Physiotherapy",
+        "name": "Danilo Nabarretti | Fisioterapia Desportiva",
+        "description": "Fisioterapia Desportiva, Terapia Manual e Recovery Muscular (incluindo bota de compressão pneumática) com atendimento domiciliar em Mogi das Cruzes - SP.",
+        "url": "https://danilo-fisioterapia.vercel.app/",
+        "image": "https://danilo-fisioterapia.vercel.app/danilo.png",
+        "telephone": "+55-11-94116-0901",
+        "paymentAccepted": "Pix, Cartão",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mogi das Cruzes",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+        },
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": -23.5225,
+                "longitude": -46.1883
+            },
+            "geoRadius": 10000
+        },
+        "sameAs": [
+            "https://www.instagram.com/fisio.danilonabarretti/"
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Danilo do Prado Nabarretti",
+            "jobTitle": "Fisioterapeuta",
+            "identifier": "CREFITO 449469-F"
+        },
+        "potentialAction": {
+            "@type": "ReserveAction",
+            "target": "https://cal.com/danilo-nabarretti/30min"
         }
+    }
     </script>
-    <!-- Ícones Lucide -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Vercel Web Analytics (passa a registrar visitas depois de ativado no painel da Vercel) -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    <!-- Tailwind CSS compilado no build (npm run build gera styles.css) -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ícones Lucide (versão fixada na v1 para evitar quebras com atualizações futuras;
+         a v1 não tem mais ícones de marcas, por isso o Instagram usa SVG próprio) -->
+    <script src="https://unpkg.com/lucide@1"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
@@ -52,7 +98,7 @@
                 <a href="https://www.instagram.com/fisio.danilonabarretti/" target="_blank" rel="noopener noreferrer" 
                    class="p-2 text-slate-600 hover:text-pink-600 hover:bg-slate-100 rounded-full transition-colors flex items-center gap-1.5 text-xs font-semibold" 
                    title="Instagram @fisio.danilonabarretti">
-                    <i data-lucide="instagram" class="w-5 h-5 text-pink-600"></i>
+                    <svg class="w-5 h-5 text-pink-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
                     <span class="hidden md:inline">@fisio.danilonabarretti</span>
                 </a>
 
@@ -77,11 +123,11 @@
                 </div>
 
                 <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                    Elimine as dores e volte ao seu esporte <span class="text-brand-600">sem sair de casa.</span>
+                    Cuide das suas dores e volte ao seu esporte com segurança, <span class="text-brand-600">sem sair de casa.</span>
                 </h1>
 
                 <p class="text-lg text-slate-600 leading-relaxed">
-                    Reabilitação desportiva individualizada e alívio imediato de dores articulares e musculares. Levo toda a estrutura necessária até a sua residência, condomínio ou box de treino.
+                    Reabilitação desportiva individualizada e tratamento de dores articulares e musculares. Levo toda a estrutura necessária até a sua residência, condomínio ou box de treino.
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-3 pt-2">
@@ -119,8 +165,9 @@
             <div class="relative flex justify-center items-center">
                 <div class="w-full max-w-md bg-gradient-to-b from-brand-50/70 to-white rounded-3xl p-8 sm:p-10 shadow-2xl border border-slate-200/80 text-center relative group">
                     <div class="relative w-52 h-52 sm:w-60 sm:h-60 mx-auto rounded-full overflow-hidden border-4 border-brand-500 shadow-xl mb-6 bg-slate-100 ring-8 ring-brand-50 transition-transform group-hover:scale-105 duration-300">
-                        <img src="danilo.png" 
-                             alt="Danilo do Prado Nabarretti - Fisioterapeuta" 
+                        <img src="danilo.png"
+                             alt="Danilo do Prado Nabarretti - Fisioterapeuta"
+                             width="476" height="476" fetchpriority="high"
                              class="w-full h-full object-cover">
                     </div>
                     
@@ -144,9 +191,9 @@
     <section id="especialidades" class="py-16 md:py-24 bg-white">
         <div class="max-w-6xl mx-auto px-4">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-xs font-bold text-brand-600 tracking-wider uppercase mb-2">Tratamentos</h2>
-                <p class="text-3xl font-extrabold text-slate-900">Como posso te ajudar?</p>
-                <p class="text-slate-600 mt-3">Abordagem ativa, baseada nas mais recentes evidências científicas para uma recuperação segura e duradoura.</p>
+                <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mb-2 block">Tratamentos</span>
+                <h2 class="text-3xl font-extrabold text-slate-900">Como posso te ajudar?</h2>
+                <p class="text-slate-600 mt-3">Abordagem ativa e baseada em evidências científicas, com foco em uma recuperação segura.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
@@ -173,12 +220,12 @@
                     </div>
                     <h3 class="text-xl font-bold text-slate-900 mb-3">Terapia Manual & Dor</h3>
                     <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Técnicas manuais para alívio rápido de dores agudas e crônicas decorrentes de rotina pesada de trabalho ou tensões posturais.
+                        Técnicas manuais para o tratamento de dores agudas e crônicas decorrentes de rotina pesada de trabalho ou tensões posturais.
                     </p>
                     <ul class="text-xs text-slate-500 space-y-2">
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Dores na coluna e lombalgias</li>
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Tensão cervical e ombros</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Ganho imediato de mobilidade</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Melhora da mobilidade</li>
                     </ul>
                 </div>
 
@@ -189,13 +236,22 @@
                     </div>
                     <h3 class="text-xl font-bold text-slate-900 mb-3">Recovery Muscular</h3>
                     <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Liberação miofascial manual e instrumental para acelerar a regeneração muscular pós-prova, pós-competição ou treinos exaustivos.
+                        Liberação miofascial manual e instrumental e bota de compressão pneumática para auxiliar a recuperação muscular pós-prova, pós-competição ou treinos exaustivos.
                     </p>
                     <ul class="text-xs text-slate-500 space-y-2">
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Liberação miofascial</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Redução expressiva da fadiga</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Otimização da performance</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Bota de compressão pneumática</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Manejo da fadiga muscular</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Suporte à performance</li>
                     </ul>
+                    <div class="mt-5 p-4 bg-brand-50 border border-brand-100 rounded-xl">
+                        <p class="text-xs font-bold text-brand-800 mb-1 flex items-center gap-1.5">
+                            <i data-lucide="wind" class="w-4 h-4"></i> Bota de compressão pneumática
+                        </p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Estimula a circulação sanguínea e linfática nas pernas com câmaras de ar que inflam e desinflam em sequência. Ajuda a reduzir inchaços, aliviar a sensação de peso nas pernas e auxiliar na recuperação muscular.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -219,13 +275,13 @@
                 <div class="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60">
                     <div class="text-2xl font-black text-brand-500 mb-3">02</div>
                     <h3 class="text-lg font-bold mb-2">Estrutura Completa</h3>
-                    <p class="text-sm text-slate-300">Levo maca portátil, therabands e materiais de liberação. Você só precisa de um espaço livre pequeno.</p>
+                    <p class="text-sm text-slate-300">Levo maca portátil, therabands, materiais de liberação e bota de compressão pneumática. Você só precisa de um espaço livre pequeno.</p>
                 </div>
 
                 <div class="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60">
                     <div class="text-2xl font-black text-brand-500 mb-3">03</div>
                     <h3 class="text-lg font-bold mb-2">Avaliação & Ação</h3>
-                    <p class="text-sm text-slate-300">Avaliação física detalhada já no primeiro encontro com aplicação imediata de condutas de alívio da dor.</p>
+                    <p class="text-sm text-slate-300">Avaliação física detalhada já no primeiro encontro, com início do tratamento na mesma sessão.</p>
                 </div>
             </div>
 
@@ -239,7 +295,7 @@
     </section>
 
     <!-- SEÇÃO DE AGENDAMENTO (CALENDÁRIO INTEGRADO + WHATSAPP) -->
-    <section id="agendamento" class="py-16 md:py-24 bg-slate-100">
+    <section id="agendamento" class="py-16 md:py-24 bg-slate-100 scroll-mt-16">
         <div class="max-w-5xl mx-auto px-4">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mb-2 block">Agenda em Tempo Real</span>
@@ -265,7 +321,13 @@
                 <!-- ÁREA DO CALENDÁRIO CAL.COM -->
                 <div class="w-full bg-white p-2 sm:p-6" style="min-height: 550px;">
                     <!-- Cal inline embed code begins -->
-                    <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline"></div>
+                    <div style="width:100%;height:100%;overflow:auto" id="my-cal-inline"></div>
+                    <noscript>
+                        <p class="text-center text-sm text-slate-600 py-8">
+                            Para ver a agenda, ative o JavaScript ou acesse
+                            <a href="https://cal.com/danilo-nabarretti/30min" class="text-brand-600 font-semibold underline">cal.com/danilo-nabarretti/30min</a>.
+                        </p>
+                    </noscript>
                     <script type="text/javascript">
                       (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
                       
@@ -284,7 +346,7 @@
 
                 <!-- Rodapé do Card com Alternativa WhatsApp -->
                 <div class="bg-slate-50 border-t border-slate-100 p-4 text-center text-xs text-slate-500">
-                    Não encontrou um bom horário? <a href="https://wa.me/5511941160901" target="_blank" class="text-emerald-600 font-bold hover:underline">Chame no WhatsApp (11) 94116-0901</a>
+                    Não encontrou um bom horário? <a href="https://wa.me/5511941160901" target="_blank" rel="noopener noreferrer" class="text-emerald-600 font-bold hover:underline">Chame no WhatsApp (11) 94116-0901</a>
                 </div>
             </div>
         </div>
@@ -295,7 +357,8 @@
         <div class="max-w-4xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
             <div class="w-48 h-48 md:w-56 md:h-56 shrink-0 rounded-full overflow-hidden border-4 border-brand-500 shadow-xl bg-slate-100">
                 <img src="danilo.png" 
-                     alt="Danilo do Prado Nabarretti" 
+                     alt="Danilo do Prado Nabarretti"
+                     width="476" height="476" loading="lazy" decoding="async"
                      class="w-full h-full object-cover">
             </div>
 
@@ -305,13 +368,13 @@
                 </div>
                 <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Danilo do Prado Nabarretti</h2>
                 <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                    Graduado em Fisioterapia e atuante em centro de recovery desportivo, meu foco de trabalho é proporcionar um cuidado humanizado e técnico. Acredito na reabilitação ativa: não apenas mascarar o desconforto com repouso passivo, mas capacitar o seu corpo para se movimentar sem dor e com máxima segurança biomecânica.
+                    Graduado em Fisioterapia e atuante em centro de recovery desportivo, meu foco de trabalho é proporcionar um cuidado humanizado e técnico. Acredito na reabilitação ativa: não apenas mascarar o desconforto com repouso passivo, mas ajudar o seu corpo a se movimentar melhor e com mais segurança.
                 </p>
                 
                 <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-4 items-center">
                     <a href="https://www.instagram.com/fisio.danilonabarretti/" target="_blank" rel="noopener noreferrer" 
                        class="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white text-xs font-bold rounded-lg hover:opacity-95 transition-all shadow-sm">
-                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
                         <span>@fisio.danilonabarretti</span>
                     </a>
 
@@ -356,7 +419,7 @@
 
             <div class="flex items-center gap-4">
                 <a href="https://www.instagram.com/fisio.danilonabarretti/" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors flex items-center gap-1">
-                    <i data-lucide="instagram" class="w-4 h-4"></i>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
                     <span>@fisio.danilonabarretti</span>
                 </a>
                 <span>•</span>
@@ -366,7 +429,7 @@
             </div>
 
             <div class="text-slate-600">
-                <p>© 2026 Danilo Nabarretti. Todos os direitos reservados.</p>
+                <p>© <span id="ano-atual">2026</span> Danilo Nabarretti. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
@@ -384,7 +447,8 @@
 
     <!-- Ativação dos Ícones Lucide -->
     <script>
-        lucide.createIcons();
+        if (window.lucide) lucide.createIcons();
+        document.getElementById('ano-atual').textContent = new Date().getFullYear();
     </script>
 </body>
 </html>
