@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danilo do Prado Nabarretti | Fisioterapia Desportiva e Alívio da Dor</title>
+    <title>Danilo do Prado Nabarretti | Fisioterapia Desportiva e Tratamento da Dor</title>
     
     <!-- Meta tags de SEO e Compartilhamento -->
-    <meta name="description" content="Fisioterapia Desportiva e Terapia Manual em Mogi das Cruzes. Atendimento domiciliar individualizado para atletas e alívio de dores crônicas. CREFITO 449469-F.">
+    <meta name="description" content="Fisioterapia Desportiva e Terapia Manual em Mogi das Cruzes. Atendimento domiciliar individualizado para atletas e tratamento de dores crônicas. CREFITO 449469-F.">
     <meta name="theme-color" content="#0d9488">
     <link rel="canonical" href="https://danilo-fisioterapia.vercel.app/">
     <link rel="icon" type="image/png" href="danilo.png">
@@ -24,27 +24,56 @@
     <meta property="og:image:height" content="476">
     <meta name="twitter:card" content="summary">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#f0fdfa',
-                            100: '#ccfbf1',
-                            500: '#14b8a6',
-                            600: '#0d9488',
-                            700: '#0f766e',
-                            800: '#115e59',
-                            900: '#134e4a',
-                        }
-                    }
-                }
-            }
+    <!-- Dados estruturados para o Google (negócio local com área de atendimento) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Physiotherapy",
+        "name": "Danilo Nabarretti | Fisioterapia Desportiva",
+        "description": "Fisioterapia Desportiva, Terapia Manual e Recovery Muscular com atendimento domiciliar em Mogi das Cruzes - SP.",
+        "url": "https://danilo-fisioterapia.vercel.app/",
+        "image": "https://danilo-fisioterapia.vercel.app/danilo.png",
+        "telephone": "+55-11-94116-0901",
+        "paymentAccepted": "Pix, Cartão",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mogi das Cruzes",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+        },
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": -23.5225,
+                "longitude": -46.1883
+            },
+            "geoRadius": 10000
+        },
+        "sameAs": [
+            "https://www.instagram.com/fisio.danilonabarretti/"
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Danilo do Prado Nabarretti",
+            "jobTitle": "Fisioterapeuta",
+            "identifier": "CREFITO 449469-F"
+        },
+        "potentialAction": {
+            "@type": "ReserveAction",
+            "target": "https://cal.com/danilo-nabarretti/30min"
         }
+    }
     </script>
+
+    <!-- Vercel Web Analytics (passa a registrar visitas depois de ativado no painel da Vercel) -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    <!-- Tailwind CSS compilado no build (npm run build gera styles.css) -->
+    <link rel="stylesheet" href="styles.css">
     <!-- Ícones Lucide (versão fixada na v1 para evitar quebras com atualizações futuras;
          a v1 não tem mais ícones de marcas, por isso o Instagram usa SVG próprio) -->
     <script src="https://unpkg.com/lucide@1"></script>
@@ -94,11 +123,11 @@
                 </div>
 
                 <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                    Elimine as dores e volte ao seu esporte <span class="text-brand-600">sem sair de casa.</span>
+                    Cuide das suas dores e volte ao seu esporte com segurança, <span class="text-brand-600">sem sair de casa.</span>
                 </h1>
 
                 <p class="text-lg text-slate-600 leading-relaxed">
-                    Reabilitação desportiva individualizada e alívio imediato de dores articulares e musculares. Levo toda a estrutura necessária até a sua residência, condomínio ou box de treino.
+                    Reabilitação desportiva individualizada e tratamento de dores articulares e musculares. Levo toda a estrutura necessária até a sua residência, condomínio ou box de treino.
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-3 pt-2">
@@ -164,7 +193,7 @@
             <div class="text-center max-w-2xl mx-auto mb-16">
                 <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mb-2 block">Tratamentos</span>
                 <h2 class="text-3xl font-extrabold text-slate-900">Como posso te ajudar?</h2>
-                <p class="text-slate-600 mt-3">Abordagem ativa, baseada nas mais recentes evidências científicas para uma recuperação segura e duradoura.</p>
+                <p class="text-slate-600 mt-3">Abordagem ativa e baseada em evidências científicas, com foco em uma recuperação segura.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
@@ -191,12 +220,12 @@
                     </div>
                     <h3 class="text-xl font-bold text-slate-900 mb-3">Terapia Manual & Dor</h3>
                     <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Técnicas manuais para alívio rápido de dores agudas e crônicas decorrentes de rotina pesada de trabalho ou tensões posturais.
+                        Técnicas manuais para o tratamento de dores agudas e crônicas decorrentes de rotina pesada de trabalho ou tensões posturais.
                     </p>
                     <ul class="text-xs text-slate-500 space-y-2">
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Dores na coluna e lombalgias</li>
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Tensão cervical e ombros</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Ganho imediato de mobilidade</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Melhora da mobilidade</li>
                     </ul>
                 </div>
 
@@ -207,12 +236,12 @@
                     </div>
                     <h3 class="text-xl font-bold text-slate-900 mb-3">Recovery Muscular</h3>
                     <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Liberação miofascial manual e instrumental para acelerar a regeneração muscular pós-prova, pós-competição ou treinos exaustivos.
+                        Liberação miofascial manual e instrumental para auxiliar a recuperação muscular pós-prova, pós-competição ou treinos exaustivos.
                     </p>
                     <ul class="text-xs text-slate-500 space-y-2">
                         <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Liberação miofascial</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Redução expressiva da fadiga</li>
-                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Otimização da performance</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Manejo da fadiga muscular</li>
+                        <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-600"></i> Suporte à performance</li>
                     </ul>
                 </div>
             </div>
@@ -243,7 +272,7 @@
                 <div class="bg-slate-800/60 p-6 rounded-2xl border border-slate-700/60">
                     <div class="text-2xl font-black text-brand-500 mb-3">03</div>
                     <h3 class="text-lg font-bold mb-2">Avaliação & Ação</h3>
-                    <p class="text-sm text-slate-300">Avaliação física detalhada já no primeiro encontro com aplicação imediata de condutas de alívio da dor.</p>
+                    <p class="text-sm text-slate-300">Avaliação física detalhada já no primeiro encontro, com início do tratamento na mesma sessão.</p>
                 </div>
             </div>
 
@@ -330,7 +359,7 @@
                 </div>
                 <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Danilo do Prado Nabarretti</h2>
                 <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                    Graduado em Fisioterapia e atuante em centro de recovery desportivo, meu foco de trabalho é proporcionar um cuidado humanizado e técnico. Acredito na reabilitação ativa: não apenas mascarar o desconforto com repouso passivo, mas capacitar o seu corpo para se movimentar sem dor e com máxima segurança biomecânica.
+                    Graduado em Fisioterapia e atuante em centro de recovery desportivo, meu foco de trabalho é proporcionar um cuidado humanizado e técnico. Acredito na reabilitação ativa: não apenas mascarar o desconforto com repouso passivo, mas ajudar o seu corpo a se movimentar melhor e com mais segurança.
                 </p>
                 
                 <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-4 items-center">

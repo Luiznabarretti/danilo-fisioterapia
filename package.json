@@ -1,0 +1,11 @@
+{
+  "name": "danilo-fisioterapia",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && tailwindcss -i ./src/input.css -o ./dist/styles.css --minify && cp index.html danilo.png dist/",
+    "dev": "tailwindcss -i ./src/input.css -o ./styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
